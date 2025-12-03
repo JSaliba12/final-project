@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations - J&C Restaurant</title>
+    <link rel="stylesheet" href="CSS/style.css"> 
+</head>
+<body class="pagecontainer">
+<nav id="main-nav">
+    <div class="containerfluid">
+        <a class="navbarbrand" href="index.html">
+            <img src="Photos/Logo/weblogo.svg" alt="J&C Logo" class="navbarlogo">
+            J&C Restaurant
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="navbarmenu">
+            <ul class="navbarnav msauto">
+                <li class="navitem"><a class="navlink" href="index.html">Home</a></li>
+                <li class="navitem"><a class="navlink" href="ourmenu.html">Our Menu</a></li>
+                <li class="navitem"><a class="navlink active" aria-current="page" href="reservation.html">Reservations</a></li>
+                <li class="navitem"><a class="navlink" href="specialevents.html">Special Events</a></li>
+                <li class="navitem"><a class="navlink" href="location.html">Our Location</a></li>
+                <li class="navitem"><a class="navlink" href="aboutus.html">About Us</a></li>
+                <li class="navitem"><a class="navlink" href="contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="pageheader textcenter">
+        <div class="container pt5">
+            <h1 class="display3">Reserve Your Spot</h1>
+            <p class="lead">Book now and explore upcoming availability.</p>
+        </div>
+    </header>
+
+    <section class="py5">
+        <div class="container">
+            <div class="row justifycontentcenter"> 
+                <div class="collg8">
+                    <h2 class="textcenter mb4">Online Reservation Form</h2>
+                    <form class="p4 rounded shadowlg bglightcustom" id="reservation-form" novalidate>
+                        <div class="mb3">
+                            <label for="resName" class="formlabel">Name</label>
+                            <input type="text" class="formcontrol" id="resName" required>
+                            <div class="invalidfeedback">Please enter your name.</div>
+                        </div>
+                        <div class="mb3">
+                            <label for="resEmail" class="formlabel">Email</label>
+                            <input type="email" class="formcontrol" id="resEmail" required>
+                            <div class="invalidfeedback">Please enter a valid email address.</div>
+                        </div>
+                        <div class="row">
+                            <div class="colmd6 mb3">
+                                <label for="resDate" class="formlabel">Date</label>
+                                <input type="date" class="formcontrol" id="resDate" required>
+                                <div class="invalidfeedback">Please select a date.</div>
+                            </div>
+                            <div class="colmd6 mb3">
+                                <label for="resTime" class="formlabel">Time</label>
+                                <input type="time" class="formcontrol" id="resTime" required>
+                                <div class="invalidfeedback">Please select a time.</div>
+                            </div>
+                        </div>
+                        <div class="mb4">
+                            <label for="resGuests" class="formlabel">Number of Guests</label>
+                            <input type="number" class="formcontrol" id="resGuests" min="1" max="10" required>
+                            <div class="invalidfeedback">Please enter the number of guests (1-10).</div>
+                        </div>
+                        
+                        <button type="submit" class="btn btnprimarycustom w100 button">Book Now</button>
+                    </form>
+                    <h3 class="textcenter mt5">Upcoming Availability</h3>
+                    <p class="textcenter">Check the calendar or call us for real-time bookings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bgdark textwhite py4">
+        <div class="container textcenter">
+            <p class="mb0">© 2025 J&C Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.navbarmenu');
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+
+            const form = document.getElementById('reservation-form');
+            form.addEventListener('submit', function (event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+                form.classList.add('wasvalidated');
+                
+                
+                Array.from(form.elements).forEach(element => {
+                    if (element.required && !element.checkValidity()) {
+                        element.style.borderColor = 'red';
+                        const feedback = element.nextElementSibling;
+                        if (feedback && feedback.classList.contains('invalidfeedback')) {
+                            feedback.style.display = 'block';
+                        }
+                    } else {
+                        element.style.borderColor = '';
+                        const feedback = element.nextElementSibling;
+                        if (feedback && feedback.classList.contains('invalidfeedback')) {
+                            feedback.style.display = 'none';
+                        }
+                    }
+                });
+            }, false);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Events - J&C Restaurant</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="pagecontainer">
+    <nav id="main-nav">
+    <div class="containerfluid">
+        <a class="navbarbrand" href="index.html">
+            <img src="Photos/Logo/weblogo.svg" alt="J&C Logo" class="navbarlogo">
+            J&C Restaurant
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="navbarmenu">
+            <ul class="navbarnav msauto">
+                <li class="navitem"><a class="navlink" href="index.html">Home</a></li>
+                <li class="navitem"><a class="navlink" href="ourmenu.html">Our Menu</a></li>
+                <li class="navitem"><a class="navlink" href="reservation.html">Reservations</a></li>
+                <li class="navitem"><a class="navlink active" aria-current="page" href="specialevents.html">Special Events</a></li>
+                <li class="navitem"><a class="navlink" href="location.html">Our Location</a></li>
+                <li class="navitem"><a class="navlink" href="aboutus.html">About Us</a></li>
+                <li class="navitem"><a class="navlink" href="contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="pageheader textcenter">
+        <div class="container pt5">
+            <h1 class="display3">Special Events & Catering</h1>
+            <p class="lead">From private parties to chef workshops, we host events for all occasions.</p>
+        </div>
+    </header>
+
+    <section class="py5 bglightcustom">
+        <div class="container">
+            <h2 class="textcenter mb5">Upcoming Events</h2>
+            
+            <div class="row align-items-center mb5"> 
+                <div class="colmd6 mb4 mb-md-0">
+                    <img src="Photos/workshop.jpg" alt="Group of chefs cooking during a workshop" class="img-fluid rounded shadowlg">
+                </div>
+                <div class="colmd6 mb4">
+                    <h3>Workshops and Tastings</h3>
+                    <p>Upcoming sessions and visual tastings. Join our expert chefs for hands-on culinary experiences and seasonal tasting menus focused on local ingredients.</p>
+                
+                </div>
+            </div>
+            
+            <div class="row align-items-center mb5">
+                <div class="colmd6 mb4 order-1 order-md-2">
+                    <img src="Photos/privatedining.jpg" alt="A long dining table set up for a private party" class="img-fluid rounded shadowlg">
+                </div>
+                <div class="colmd6 mb4 order-2 order-md-1">
+                    <h3>Private Parties</h3>
+                    <p>Party offerings, photo gallery, and booking process. We offer customized menus and tailored décor for birthdays, corporate gatherings, and intimate celebrations.</p>
+                    <a href="contactus.html" class="btn btnsecondarycustom">Request a Quote</a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <section class="py5">
+        <div class="container">
+            <h2 class="textcenter mb5">Weddings at Our Place</h2>
+            <div class="row justifycontentcenter">
+                <div class="colmd8">
+                    
+                    <div class="row mb-4">
+                        <div class="colmd6 mb-4">
+                            <img src="Photos/wedding.jpeg" alt="Outdoor wedding ceremony setup with a floral arch" class="img-fluid rounded shadowlg">
+                        </div>
+                        <div class="colmd6 mb-4">
+                            <img src="Photos/wedding2.jpg" alt="Newly married couple holding hands in the venue garden" class="img-fluid rounded shadowlg">
+                        </div>
+                    </div>
+                    
+                    <h4>Wedding Packages</h4>
+                    <p>Frequently asked questions and venue highlights. Our venue provides the perfect backdrop for your special day, featuring beautiful indoor and outdoor spaces. Contact our events coordinator for detailed package information.</p>
+                    <a href="contactus.html" class="btn btnoutlinecustom">Start Planning Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bgdark textwhite py4">
+        <div class="container textcenter">
+            <p class="mb0">© 2025 J&C Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.navbarmenu');
+            
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

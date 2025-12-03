@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - J&C Restaurant</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="pagecontainer">
+    <nav id="main-nav">
+    <div class="containerfluid">
+        <a class="navbarbrand" href="index.html">
+            <img src="Photos/Logo/weblogo.svg" alt="J&C Logo" class="navbarlogo">
+            J&C Restaurant
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="navbarmenu">
+            <ul class="navbarnav msauto">
+                <li class="navitem"><a class="navlink" href="index.html">Home</a></li>
+                <li class="navitem"><a class="navlink" href="ourmenu.html">Our Menu</a></li>
+                <li class="navitem"><a class="navlink" href="reservation.html">Reservations</a></li>
+                <li class="navitem"><a class="navlink" href="specialevents.html">Special Events</a></li>
+                <li class="navitem"><a class="navlink" href="location.html">Our Location</a></li>
+                <li class="navitem"><a class="navlink" href="aboutus.html">About Us</a></li>
+                <li class="navitem"><a class="navlink active" aria-current="page" href="contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="pageheader textcenter">
+        <div class="container pt5">
+            <h1 class="display3">Contact Us</h1>
+            <p class="lead">Send us feedback or connect with us directly.</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row justifycontentcenter">
+                <div class="collg8">
+                    <h2 class="textcenter mb4">Feedback Form</h2>
+                    <form class="p4 rounded shadowlg bglightcustom">
+                        <div class="mb-3">
+                            <label for="contactName" class="formlabel">Name</label>
+                            <input type="text" class="formcontrol" id="contactName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="formlabel">Email</label>
+                            <input type="email" class="formcontrol" id="contactEmail" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactMessage" class="formlabel">Message/Feedback</label>
+                            <textarea class="formcontrol" id="contactMessage" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btnprimarycustom w100 button">Send Message</button>
+                    </form>
+
+                    <h3 class="text-center mt-5">Connect with us</h3>
+                    <p class="textcenter">Find answers to frequently asked questions below.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bgdark textwhite py4">
+        <div class="container textcenter">
+            <p class="mb0">© 2025 J&C Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.navbarmenu');
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

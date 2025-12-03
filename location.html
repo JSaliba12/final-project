@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Location - J&C Restaurant</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="pagecontainer">
+    <nav id="main-nav">
+    <div class="containerfluid">
+        <a class="navbarbrand" href="index.html">
+            <img src="Photos/Logo/weblogo.svg" alt="J&C Logo" class="navbarlogo">
+            J&C Restaurant
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="navbarmenu">
+            <ul class="navbarnav msauto">
+                <li class="navitem"><a class="navlink" href="index.html">Home</a></li>
+                <li class="navitem"><a class="navlink" href="ourmenu.html">Our Menu</a></li>
+                <li class="navitem"><a class="navlink" href="reservation.html">Reservations</a></li>
+                <li class="navitem"><a class="navlink" href="specialevents.html">Special Events</a></li>
+                <li class="navitem"><a class="navlink active" aria-current="page" href="location.html">Our Location</a></li>
+                <li class="navitem"><a class="navlink" href="aboutus.html">About Us</a></li>
+                <li class="navitem"><a class="navlink" href="contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="pageheader textcenter">
+        <div class="container pt5">
+            <h1 class="display3">Our Location</h1>
+            <p class="lead">Find us here and view our directions and parking information.</p>
+        </div>
+    </header>
+
+    <section class="py5">
+        <div class="container">
+            <h2 class="textcenter mb5">Come and Visit Us</h2>
+            <div class="row">
+                <div class="colmd6 mb4">
+                    <div class="card p4 h100 bglightcustom"> 
+                        <h3>Address & Contact</h3>
+                        <address class="mb-0">
+                            <p>J&C Restaurant</p>
+                            <p>Stargate, Zahle, Lebanon</p>
+                            <p>Phone: +961 8 808 844</p>
+                            <p>Email: info@jandcrestaurant.com</p>
+                        </address>
+                    </div>
+                </div>
+                <div class="colmd6 mb4">
+                    <div class="card p4 h100 bglightcustom">
+                        <h3>Opening Hours</h3>
+                        <ul class="listunstyled mb0">
+                            <li>Monday - Thursday: 11:00 AM - 10:00 PM</li>
+                            <li>Friday - Saturday: 11:00 AM - 12:00 AM</li>
+                            <li>Sunday: 12:00 PM - 12:00 AM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <h3 class="mt4 textcenter">Directions and Parking</h3>
+            <div class="ratio my4 rounded shadow">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1!2d0!3d0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQ5JzUyLjkiTiA1MMKwMTMnMDYuNiJF!5e0!3m2!1sen!2sus!4v1600000000000" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <p class="textcenter">Parking is available in the lot behind the establishment.</p>
+        </div>
+    </section>
+
+    <footer class="bgdark textwhite py4">
+        <div class="container textcenter">
+            <p class="mb0">© 2025 J&C Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.navbarmenu');
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
